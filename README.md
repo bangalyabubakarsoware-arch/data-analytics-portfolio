@@ -22,3 +22,7 @@ results in a way that helps people make decisions.
 I'm building a portfolio of data analysis projects with real-world datasets.
 Each project will cover the business question, the data, my analysis process
 and the key insights. New projects will be added here.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/soware-bangaly-abubakar-0b54a8285)
