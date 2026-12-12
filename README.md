@@ -13,6 +13,10 @@ results in a way that helps people make decisions.
 - **Python**: data analysis
 - **Power BI**: dashboards and KPIs
 
+## Certifications
+
+- **Google Data Analytics Professional Certificate**
+
 ## What I'm working on
 
 I'm building a portfolio of data analysis projects with real-world datasets.
