@@ -2,7 +2,7 @@
 
 **Senior Data Analyst & Business Analyst** · Nordgold · Conakry, Guinea
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soware-bangaly-abubakar-0b54a8285)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soware-bangaly-abubakar-0b54a8285) [![X](https://img.shields.io/badge/X-@sowareb-000000?logo=x&logoColor=white)](https://x.com/sowareb)
 
 ---
 
@@ -52,3 +52,4 @@ the business question, the data, the analysis process and the key insights.
 ## Connect
 
 - **LinkedIn:** [soware-bangaly-abubakar](https://www.linkedin.com/in/soware-bangaly-abubakar-0b54a8285)
+- **X (Twitter):** [@sowareb](https://x.com/sowareb)
